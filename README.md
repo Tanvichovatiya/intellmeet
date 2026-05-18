@@ -27,4 +27,12 @@ Full API documentation: [server/README.md](server/README.md)
 | F-06 | Teams, projects, Kanban tasks | `/api/teams`, `/api/tasks` |
 | F-07 | Analytics | `/api/analytics` |
 
-Frontend (React 19 + Vite + TypeScript) — coming next.
+## Frontend (`client/`)
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+Open http://localhost:5173 — React + Vite + Tailwind + Axios.
